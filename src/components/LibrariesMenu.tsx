@@ -19,7 +19,6 @@ export default function LibrariesMenu({ compact = false }: { compact?: boolean }
         { name: t.footer.credits.bassfx, url: 'https://www.un4seen.com' },
         { name: t.footer.credits.waveform, url: undefined },
         { name: t.footer.credits.echo, url: undefined },
-        { name: t.footer.credits.bass_engine, url: undefined },
         { name: t.footer.credits.slowed_reverb, url: undefined },
         { name: t.footer.credits.taglib, url: 'https://github.com/taglib/taglib' },
         { name: t.footer.credits.taglib_android, url: 'https://github.com/Kyant0/taglib' },

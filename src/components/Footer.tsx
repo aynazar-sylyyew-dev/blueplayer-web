@@ -85,17 +85,7 @@ export default function Footer() {
                         <span>{t.footer.credits.echo}</span>
                     </div>
 
-                    {/* 5. blueplayer_bass_engine */}
-                    <div className="credit-item">
-                        <div className="credit-icon">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M2 12c2.2 0 2.8-7 5-7s2.6 14 5 14 2.8-14 5-14 2.8 7 5 7" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                            </svg>
-                        </div>
-                        <span>{t.footer.credits.bass_engine}</span>
-                    </div>
-
-                    {/* 6. blueplayer_slowed_reverb */}
+                    {/* 5. blueplayer_slowed_reverb */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -105,7 +95,7 @@ export default function Footer() {
                         <span>{t.footer.credits.slowed_reverb}</span>
                     </div>
 
-                    {/* 7. TagLib */}
+                    {/* 6. TagLib */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -116,7 +106,7 @@ export default function Footer() {
                         <span>{t.footer.credits.taglib}</span>
                     </div>
 
-                    {/* 8. TagLib Android */}
+                    {/* 7. TagLib Android */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -127,7 +117,7 @@ export default function Footer() {
                         <span>{t.footer.credits.taglib_android}</span>
                     </div>
 
-                    {/* 9. iTunes Search API */}
+                    {/* 8. iTunes Search API */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -137,7 +127,7 @@ export default function Footer() {
                         <span>{t.footer.credits.itunes}</span>
                     </div>
 
-                    {/* 10. Deezer API */}
+                    {/* 9. Deezer API */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -147,7 +137,7 @@ export default function Footer() {
                         <span>{t.footer.credits.deezer}</span>
                     </div>
 
-                    {/* 11. MusicBrainz & Cover Art Archive */}
+                    {/* 10. MusicBrainz & Cover Art Archive */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -158,7 +148,7 @@ export default function Footer() {
                         <span>{t.footer.credits.musicbrainz}</span>
                     </div>
 
-                    {/* 12. Last.fm */}
+                    {/* 11. Last.fm */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -168,7 +158,7 @@ export default function Footer() {
                         <span>{t.footer.credits.lastfm}</span>
                     </div>
 
-                    {/* 13. Wikipedia */}
+                    {/* 12. Wikipedia */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">

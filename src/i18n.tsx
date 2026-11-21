@@ -34,7 +34,6 @@ interface Dict {
             bassfx: string
             waveform: string
             echo: string
-            bass_engine: string
             slowed_reverb: string
             taglib: string
             taglib_android: string
@@ -77,7 +76,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 bassfx: 'BASS FX © J0Bnik',
                 waveform: 'blueplayer_waveform_extractor © Aýnazar Sylyýew',
                 echo: 'blueplayer_stereo_echo © Aýnazar Sylyýew',
-                bass_engine: 'blueplayer_bass_engine © Aýnazar Sylyýew',
                 slowed_reverb: 'blueplayer_slowed_reverb © Aýnazar Sylyýew',
                 taglib: 'TagLib © Scott Wheeler',
                 taglib_android: 'TagLib for Android © Kyant0',
@@ -121,7 +119,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 bassfx: 'BASS FX © J0Bnik',
                 waveform: 'blueplayer_waveform_extractor © Aýnazar Sylyýew',
                 echo: 'blueplayer_stereo_echo © Aýnazar Sylyýew',
-                bass_engine: 'blueplayer_bass_engine © Aýnazar Sylyýew',
                 slowed_reverb: 'blueplayer_slowed_reverb © Aýnazar Sylyýew',
                 taglib: 'TagLib © Scott Wheeler',
                 taglib_android: 'TagLib для Android © Kyant0',
@@ -165,7 +162,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 bassfx: 'BASS FX © J0Bnik',
                 waveform: 'blueplayer_waveform_extractor © Aýnazar Sylyýew',
                 echo: 'blueplayer_stereo_echo © Aýnazar Sylyýew',
-                bass_engine: 'blueplayer_bass_engine © Aýnazar Sylyýew',
                 slowed_reverb: 'blueplayer_slowed_reverb © Aýnazar Sylyýew',
                 taglib: 'TagLib © Scott Wheeler',
                 taglib_android: 'Android için TagLib © Kyant0',
@@ -209,7 +205,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 bassfx: 'BASS FX © J0Bnik',
                 waveform: 'blueplayer_waveform_extractor © Aýnazar Sylyýew',
                 echo: 'blueplayer_stereo_echo © Aýnazar Sylyýew',
-                bass_engine: 'blueplayer_bass_engine © Aýnazar Sylyýew',
                 slowed_reverb: 'blueplayer_slowed_reverb © Aýnazar Sylyýew',
                 taglib: 'TagLib © Scott Wheeler',
                 taglib_android: 'Android-ке арналған TagLib © Kyant0',
@@ -253,7 +248,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 bassfx: 'BASS FX © J0Bnik',
                 waveform: 'blueplayer_waveform_extractor © Aýnazar Sylyýew',
                 echo: 'blueplayer_stereo_echo © Aýnazar Sylyýew',
-                bass_engine: 'blueplayer_bass_engine © Aýnazar Sylyýew',
                 slowed_reverb: 'blueplayer_slowed_reverb © Aýnazar Sylyýew',
                 taglib: 'TagLib © Scott Wheeler',
                 taglib_android: 'Android uchun TagLib © Kyant0',
@@ -297,7 +291,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 bassfx: 'BASS FX © J0Bnik',
                 waveform: 'blueplayer_waveform_extractor © Aýnazar Sylyýew',
                 echo: 'blueplayer_stereo_echo © Aýnazar Sylyýew',
-                bass_engine: 'blueplayer_bass_engine © Aýnazar Sylyýew',
                 slowed_reverb: 'blueplayer_slowed_reverb © Aýnazar Sylyýew',
                 taglib: 'TagLib © Scott Wheeler',
                 taglib_android: 'Android үчүн TagLib © Kyant0',
@@ -341,7 +334,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 bassfx: 'BASS FX © J0Bnik',
                 waveform: 'blueplayer_waveform_extractor © Aýnazar Sylyýew',
                 echo: 'blueplayer_stereo_echo © Aýnazar Sylyýew',
-                bass_engine: 'blueplayer_bass_engine © Aýnazar Sylyýew',
                 slowed_reverb: 'blueplayer_slowed_reverb © Aýnazar Sylyýew',
                 taglib: 'TagLib © Scott Wheeler',
                 taglib_android: 'TagLib барои Android © Kyant0',
