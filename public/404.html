@@ -20,24 +20,18 @@
     <title>404 — Blue Player</title>
     <style>
         :root,
-        [data-theme='dark'] {
-            --bg: #000000;
-            --text: #f2f4f8;
-            --muted: #9aa0ab;
-            --accent: #2f8bff;
-            --accent-2: #0060df;
-            --glow: rgba(47, 139, 255, 0.22);
-            color-scheme: dark;
+        [data-theme='light'] {
+            color-scheme: light;
+            --bg: #ffffff;
+            --text: #1a1a1a;
+            --muted: #5f5f5f;
         }
 
-        [data-theme='light'] {
-            --bg: #ffffff;
-            --text: #10131a;
-            --muted: #5b6472;
-            --accent: #0070f3;
-            --accent-2: #0055d4;
-            --glow: rgba(0, 112, 243, 0.14);
-            color-scheme: light;
+        [data-theme='dark'] {
+            color-scheme: dark;
+            --bg: #101012;
+            --text: #e8e8e8;
+            --muted: #a0a0a0;
         }
 
         * {
@@ -56,40 +50,12 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 48px 16px;
+            padding: 48px 20px;
             text-align: center;
-            position: relative;
-            overflow-x: hidden;
-            transition: background 0.25s, color 0.25s;
-        }
-
-        body::before,
-        body::after {
-            content: '';
-            position: absolute;
-            border-radius: 50%;
-            background: radial-gradient(circle, var(--glow), transparent 70%);
-            pointer-events: none;
-        }
-
-        body::before {
-            width: 560px;
-            height: 560px;
-            top: -180px;
-            right: -180px;
-        }
-
-        body::after {
-            width: 460px;
-            height: 460px;
-            bottom: -150px;
-            left: -150px;
         }
 
         .wrap {
             max-width: 560px;
-            position: relative;
-            z-index: 1;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -102,30 +68,25 @@
             color: var(--text);
             text-decoration: none;
             font-weight: 700;
-            font-size: 1.15rem;
+            font-size: 1.05rem;
             margin-bottom: 40px;
         }
 
         .logo-icon {
-            width: 34px;
-            height: 34px;
-            filter: drop-shadow(0 2px 10px rgba(47, 139, 255, 0.45));
+            width: 32px;
+            height: 32px;
         }
 
         .error-code {
-            font-size: clamp(5rem, 16vw, 10rem);
-            font-weight: 800;
+            font-size: clamp(4rem, 14vw, 7rem);
+            font-weight: 700;
             line-height: 1;
-            letter-spacing: -0.05em;
-            background: linear-gradient(135deg, var(--accent), var(--accent-2));
-            -webkit-background-clip: text;
-            background-clip: text;
-            -webkit-text-fill-color: transparent;
+            letter-spacing: -0.03em;
             margin-bottom: 12px;
         }
 
         .title {
-            font-size: clamp(1.4rem, 4vw, 1.9rem);
+            font-size: 1.4rem;
             font-weight: 700;
             margin-bottom: 10px;
         }
@@ -133,7 +94,7 @@
         .subtitle {
             color: var(--muted);
             font-size: 1rem;
-            margin-bottom: 32px;
+            margin-bottom: 28px;
             max-width: 420px;
         }
 
@@ -141,19 +102,11 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            padding: 12px 26px;
-            border-radius: 12px;
+            color: var(--text);
+            text-decoration: underline;
+            text-underline-offset: 3px;
             font-size: 0.95rem;
             font-weight: 600;
-            text-decoration: none;
-            background: linear-gradient(135deg, var(--accent), var(--accent-2));
-            color: #fff;
-            box-shadow: 0 8px 24px rgba(47, 139, 255, 0.35);
-            transition: transform 0.15s;
-        }
-
-        .btn:hover {
-            transform: translateY(-2px);
         }
 
         .btn svg {
@@ -162,18 +115,13 @@
         }
 
         .feedback {
-            margin-top: 48px;
+            margin-top: 40px;
             font-size: 0.85rem;
             color: var(--muted);
         }
 
         .feedback a {
-            color: var(--accent);
-            text-decoration: none;
-        }
-
-        .feedback a:hover {
-            text-decoration: underline;
+            color: inherit;
         }
     </style>
 </head>
