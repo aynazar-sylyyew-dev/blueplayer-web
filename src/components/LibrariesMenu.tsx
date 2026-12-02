@@ -22,6 +22,7 @@ export default function LibrariesMenu({ compact = false }: { compact?: boolean }
         { name: t.footer.credits.slowed_reverb, url: undefined },
         { name: t.footer.credits.taglib, url: 'https://github.com/taglib/taglib' },
         { name: t.footer.credits.taglib_android, url: 'https://github.com/Kyant0/taglib' },
+        { name: t.footer.credits.glide, url: 'https://github.com/bumptech/glide' },
         { name: t.footer.credits.itunes, url: 'https://developer.apple.com/itunes/' },
         { name: t.footer.credits.deezer, url: 'https://deezer.com' },
         { name: t.footer.credits.musicbrainz, url: 'https://musicbrainz.org' },

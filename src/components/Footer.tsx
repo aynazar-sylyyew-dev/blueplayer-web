@@ -65,7 +65,7 @@ export default function Footer() {
                         <span>{t.footer.credits.bassfx}</span>
                     </div>
 
-                    {/* 3. blueplayer_waveform_extractor */}
+                    {/* 3. Blue Player Waveform Extractor */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -75,7 +75,7 @@ export default function Footer() {
                         <span>{t.footer.credits.waveform}</span>
                     </div>
 
-                    {/* 4. blueplayer_stereo_echo */}
+                    {/* 4. Blue Player Stereo Echo */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -85,7 +85,7 @@ export default function Footer() {
                         <span>{t.footer.credits.echo}</span>
                     </div>
 
-                    {/* 5. blueplayer_slowed_reverb */}
+                    {/* 5. Blue Player Slowed Reverb */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -117,7 +117,20 @@ export default function Footer() {
                         <span>{t.footer.credits.taglib_android}</span>
                     </div>
 
-                    {/* 8. iTunes Search API */}
+                    {/* 8. Glide */}
+                    <div className="credit-item">
+                        <div className="credit-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M2 8h3M2 12h3M2 16h3" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+                                <rect x="7" y="5" width="15" height="14" rx="2" fill="none" stroke="currentColor" strokeWidth="1.8" />
+                                <circle cx="11.5" cy="9.5" r="1.2" fill="currentColor" />
+                                <path d="M7.5 16.5l4-4 3 3 2.5-2.5 4.5 4.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                            </svg>
+                        </div>
+                        <span>{t.footer.credits.glide}</span>
+                    </div>
+
+                    {/* 9. iTunes Search API */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -127,7 +140,7 @@ export default function Footer() {
                         <span>{t.footer.credits.itunes}</span>
                     </div>
 
-                    {/* 9. Deezer API */}
+                    {/* 10. Deezer API */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -137,7 +150,7 @@ export default function Footer() {
                         <span>{t.footer.credits.deezer}</span>
                     </div>
 
-                    {/* 10. MusicBrainz & Cover Art Archive */}
+                    {/* 11. MusicBrainz & Cover Art Archive */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -148,7 +161,7 @@ export default function Footer() {
                         <span>{t.footer.credits.musicbrainz}</span>
                     </div>
 
-                    {/* 11. Last.fm */}
+                    {/* 12. Last.fm */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -158,7 +171,7 @@ export default function Footer() {
                         <span>{t.footer.credits.lastfm}</span>
                     </div>
 
-                    {/* 12. Wikipedia */}
+                    {/* 13. Wikipedia */}
                     <div className="credit-item">
                         <div className="credit-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
