@@ -30,7 +30,7 @@
     </div>
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective date: 8 November 2026 · Last updated: 8 November 2026 · Published by Seydi Charyyev ·
+    <p class="updated">Effective date: 7 December 2026 · Last updated: 7 December 2026 · Published by Seydi Charyyev ·
       App developed by Aýnazar Sylyýew</p>
 
     <div class="card">
@@ -39,7 +39,7 @@
         <strong>We do not collect, receive or store your personal data on our servers.</strong> Blue Player is a local
         music player. It has no accounts, no registration, no advertising, no payments and no analytics. Your music
         library, playlists, favorites, bookmarks, play statistics and settings are stored only on your device and never
-        leave it unless you turn Internet access on.
+        leave it unless you turn Internet access on. In shuffle mode Blue Player also learns from how you listen, so it can suggest a few tracks from your queue. That learning is stored only on your device too; see "Shuffle suggestions (Phantom)" below.
       </div>
       <p>Internet access is off by default. While it is off, Blue Player sends no requests to any server and shows no
         images from the internet. If you turn it on in Settings → Advanced, the track title and artist name, or only the
@@ -71,8 +71,8 @@
           </tr>
           <tr>
             <td>Stored on device</td>
-            <td>Your library index, playlists, favorites, bookmarks, play statistics, app and equalizer settings, and
-              downloaded cover/artist images. See the next section.</td>
+            <td>Your library index, playlists, favorites, bookmarks, play statistics, shuffle suggestion data, app and equalizer
+              settings, and downloaded cover/artist images. See the next section.</td>
           </tr>
           <tr>
             <td>Secured in transit</td>
@@ -101,11 +101,34 @@
         <li>Playlists, favorites, bookmarks (saved playback positions) and the last playback queue.</li>
         <li>Play statistics: how often and when each track was played. They power the Library categories "Recent", "Top"
           and "Forgotten".</li>
+        <li>Shuffle suggestion data (Phantom): a score for each track built from your listening (completed plays,
+          skips, favorites and playlist additions), the times of your last skip and last suggestion, and clean
+          play counts. Per day: the number of completed plays and minutes played, kept for 60 days. Totals, the
+          lengths of your last 30 shuffle sessions and whether the learning period has finished. Figures are tied
+          to track identifiers from your library, not to file paths.</li>
         <li>App settings and equalizer settings.</li>
         <li>Downloaded cover art and artist images, plus any custom album art you choose.</li>
       </ul>
       <p>Uninstalling the app removes all of this data from your device. Cover and image caches can be cleared in
         Settings → Advanced.</p>
+    </div>
+
+    <div class="card">
+      <h2>Shuffle suggestions (Phantom)</h2>
+      <p>When shuffle is on, Blue Player can add a few tracks from your current queue to the shuffle order, based on
+        how you listen. It learns from your listening in every mode, but it suggests tracks only in shuffle. It runs
+        in the background without any screen of its own, and shuffle still decides what plays.</p>
+      <ul>
+        <li>Learning starts with your first use. Suggestions begin only after about a week of active use, enough
+          listening, and enough tracks that you have clearly played through or added to favorites or a playlist.
+          Until then it stays silent.</li>
+        <li>Everything stays on your device. This data is never sent to any server and never shared with any
+          service. Turning Internet access on does not change this.</li>
+        <li>This version has no on/off switch for learning. You can erase all of its data at any time in Settings
+          → Advanced → Reset ("Clear Phantom data"). After erasing, learning starts again from zero.</li>
+        <li>Uninstalling the app removes this data as well.</li>
+      </ul>
+      <p>Suggestions never take more than one fifth of a queue.</p>
     </div>
 
     <div class="card">
@@ -268,6 +291,7 @@
         <li>Turn off the Online covers switch to stop background and playback-screen cover lookups while Internet access
           is on (Settings → Advanced). The track information screen is not affected.</li>
         <li>Clear the cover and image caches (Settings → Advanced).</li>
+        <li>Erase the shuffle suggestion data (Phantom) in Settings → Advanced → Reset.</li>
         <li>Uninstall the app to remove all data stored on your device.</li>
         <li>Request written confirmation that we hold no data about you by emailing the contact below.</li>
       </ul>
@@ -292,7 +316,7 @@
         Sazlamalar → Giňeldilen bölüminde açsaňyz, sazlaryň ady we ýerine ýetiriji sanawdaky üçünji tarap hyzmatlaryna
         iberilýär. Bu hyzmatlar IP-adresiňizi görüp biler. Biz siziň şahsy maglumatlaryňyzy ýygnamaýarys, kabul
         etmeýäris
-        we saklamaýarys. Programma Google Play-iň täze çäklendirmelerine degişli bolan rugsatlary (Location, Contacts,
+        we saklamaýarys. Shuffle režiminde programma diňleýşiňize görä käbir sazlary teklip edýär; bu maglumatlar diňe enjamyňyzda saklanýar we hiç ýere iberilmeýär. Olary Sazlamalar → Giňeldilen bölüminden arassalap bilersiňiz. Programma Google Play-iň täze çäklendirmelerine degişli bolan rugsatlary (Location, Contacts,
         Call Log, SMS, Local Network, All Files Access) ulanmaýar.</p>
     </div>
 
@@ -305,7 +329,7 @@
         его включите, для поиска обложек отправляются название трека и исполнитель, а для фото исполнителей — только имя
         исполнителя. Эти данные уходят сторонним сервисам из списка выше, и они видят IP-адрес. Режим «только Wi-Fi»
         действует на все запросы, все запросы идут по HTTPS. Выключить можно в Настройки → Дополнительно. Мы не получаем
-        и не храним ваши данные. Приложение не использует разрешения, ограниченные новыми политиками Google Play
+        и не храним ваши данные. В режиме shuffle приложение учится на ваших прослушиваниях и иногда предлагает треки из текущей очереди. Эти данные тоже хранятся только на устройстве и никуда не отправляются. Стереть их можно в Настройки → Дополнительно → Сброс. Приложение не использует разрешения, ограниченные новыми политиками Google Play
         (Location, Contacts, Call Log, SMS, Local Network, All Files Access), поэтому никакие декларации в Play Console
         не требуются.</p>
     </div>
