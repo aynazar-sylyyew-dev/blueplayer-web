@@ -1,12 +1,19 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { readStorage, writeStorage } from './storage'
+import { ThemeContext } from './theme-context'
 
 export type ThemeMode = 'system' | 'light' | 'dark'
 export type ResolvedTheme = 'light' | 'dark'
 
-const ThemeContext = createContext<{ mode: ThemeMode; setMode: (m: ThemeMode) => void; resolved: ResolvedTheme } | null>(null)
+function isThemeMode(value: string | null): value is ThemeMode {
+    return value === 'system' || value === 'light' || value === 'dark'
+}
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
-    const [mode, setMode] = useState<ThemeMode>(() => (localStorage.getItem('theme') as ThemeMode) || 'system')
+    const [mode, setMode] = useState<ThemeMode>(() => {
+        const saved = readStorage('bp:theme')
+        return isThemeMode(saved) ? saved : 'system'
+    })
     const [systemLight, setSystemLight] = useState(() => window.matchMedia('(prefers-color-scheme: light)').matches)
 
     useEffect(() => {
@@ -19,15 +26,14 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
     const resolved: ResolvedTheme = mode === 'system' ? (systemLight ? 'light' : 'dark') : mode
 
     useEffect(() => {
-        localStorage.setItem('theme', mode)
+        writeStorage('bp:theme', mode)
+    }, [mode])
+
+    useEffect(() => {
         document.documentElement.dataset.theme = resolved
-    }, [mode, resolved])
+    }, [resolved])
 
-    return <ThemeContext.Provider value={{ mode, setMode, resolved }}>{children}</ThemeContext.Provider>
-}
+    const value = useMemo(() => ({ mode, setMode, resolved }), [mode, resolved])
 
-export function useTheme() {
-    const ctx = useContext(ThemeContext)
-    if (!ctx) throw new Error('useTheme must be used within ThemeProvider')
-    return ctx
+    return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>
 }
