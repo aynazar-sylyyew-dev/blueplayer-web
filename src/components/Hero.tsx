@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
-import { useLang } from '../i18n'
-import { useTheme } from '../theme'
+import { useLang } from '../i18n-context'
+import { useTheme } from '../theme-context'
 import Phone from './Phone'
 import { screenshotsFor } from '../screenshots'
 
@@ -11,9 +11,10 @@ export default function Hero() {
     const [index, setIndex] = useState(0)
 
     useEffect(() => {
-        const id = setInterval(() => setIndex((i) => (i + 1) % shots.length), 4000)
-        return () => clearInterval(id)
-    }, [shots.length])
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+        const id = window.setTimeout(() => setIndex((i) => (i + 1) % shots.length), 4000)
+        return () => window.clearTimeout(id)
+    }, [index, shots.length])
 
     return (
         <section className="hero" id="top">
@@ -26,15 +27,24 @@ export default function Hero() {
                 <div className="hero-phone reveal">
                     <Phone>
                         {shots.map((src, i) => (
-                            <img key={src} src={src} alt="" className={'slide' + (i === index ? ' active' : '')} />
+                            <img
+                                key={src}
+                                src={src}
+                                alt=""
+                                className={'slide' + (i === index ? ' active' : '')}
+                                loading={i === 0 ? 'eager' : 'lazy'}
+                                decoding="async"
+                            />
                         ))}
                         <div className="phone-dots">
                             {shots.map((_, i) => (
                                 <button
                                     key={i}
+                                    type="button"
                                     className={i === index ? 'dot active' : 'dot'}
                                     onClick={() => setIndex(i)}
-                                    aria-label={`Screen ${i + 1}`}
+                                    aria-label={t.showcase[i].title}
+                                    aria-current={i === index ? 'true' : undefined}
                                 />
                             ))}
                         </div>
