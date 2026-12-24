@@ -1,4 +1,4 @@
-import { useLang } from '../i18n'
+import { useLang } from '../i18n-context'
 import LanguageSwitcher from './LanguageSwitcher'
 import LibrariesMenu from './LibrariesMenu'
 import Logo from './Logo'

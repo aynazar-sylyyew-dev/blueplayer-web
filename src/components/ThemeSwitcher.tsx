@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
-import { useLang } from '../i18n'
-import { useTheme, type ThemeMode } from '../theme'
+import { useLang } from '../i18n-context'
+import { useTheme } from '../theme-context'
+import type { ThemeMode } from '../theme'
 
 export default function ThemeSwitcher() {
     const { mode, setMode } = useTheme()
