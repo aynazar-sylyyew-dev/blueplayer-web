@@ -4,22 +4,25 @@
 
 ## Features
 
-- Hero with animated phone mockup (auto-cycling 3 screenshots)
+- Hero with an animated phone mockup (auto-cycling 3 screenshots, pauses for reduced motion)
 - 3 showcase sections (Now playing / Track library / Equalizer)
-- Theme switcher: System / Light / Dark (persisted in localStorage)
+- Theme switcher: System / Light / Dark (persisted in localStorage, applied before first paint)
 - 7 languages: English, Русский, Türkçe, Қазақша, O'zbekcha, Кыргызча, Тоҷикӣ
 - Used Libraries dropdown with external links
 - Legal docs: Privacy Policy, Terms of Service, Disclaimer & DMCA
+- Error boundary with a fallback screen and a reload button
+- Content Security Policy in production builds
 - Scroll reveal animations via IntersectionObserver
 - Fully responsive
 
 ## Tech Stack
 
-- React 19 + TypeScript 7
+- React 19 + TypeScript
 - Vite 8
 - Oxlint
+- Playwright (smoke tests)
 - Pure CSS with CSS variables
-- GitHub Pages
+- GitHub Pages, deployed by GitHub Actions
 
 ## Quick Start
 
@@ -27,36 +30,23 @@ Requires **Node.js 22+** and **npm 10+**.
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173
+npm run dev        # http://localhost:5173/blueplayer-web/
 npm run build      # production build in dist/
 npm run preview    # preview production build
 npm run lint       # lint with Oxlint
+npx playwright install chromium   # once, for the smoke tests
+npm run test:e2e   # smoke tests (builds and serves the site itself)
 ```
 
-## Deploy to GitHub Pages
+## Screenshots
 
-```bash
-npm run deploy
-```
+1. Put the six original screenshots into `screenshots-src/` with these names: `now-playing-dark.png`, `now-playing-light.png`, `library-dark.png`, `library-light.png`, `equalizer-dark.png`, `equalizer-light.png`.
+2. Run `python scripts/optimize-screenshots.py` (needs `pip install pillow`). It writes WebP files to `public/screenshots/`.
+3. Commit the changed files in `public/screenshots/`.
 
-This runs `npm run build` and publishes `dist/` to the `gh-pages` branch via gh-pages package.
+## Deploy
 
-## One-time GitHub setup (UI)
-
-1. Open **Settings → Pages** in the repo
-2. Under **Build and deployment → Branch**, select `gh-pages` / `/` (root)
-3. Click **Save**
-
-Site goes live at https://aynazar-sylyyew-dev.github.io/blueplayer-web/ within ~60 seconds.
-
-## After code changes
-
-```bash
-git add .
-git commit -m "describe changes"
-git push
-npm run deploy
-```
+Every push to `main` runs `.github/workflows/deploy.yml`: install, lint, smoke tests, build, publish. In **Settings → Pages**, set the source to **GitHub Actions**. Nothing needs to be published by hand.
 
 ## Contact
 
