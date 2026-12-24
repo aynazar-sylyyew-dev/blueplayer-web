@@ -1,18 +1,9 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { readStorage, writeStorage } from './storage'
+import { I18nContext } from './i18n-context'
+import type { LangCode } from './languages'
 
-export type LangCode = 'en' | 'ru' | 'tr' | 'kk' | 'uz' | 'ky' | 'tg'
-
-export const LANGS: { code: LangCode; label: string }[] = [
-    { code: 'en', label: 'English' },
-    { code: 'ru', label: 'Русский' },
-    { code: 'tr', label: 'Türkçe' },
-    { code: 'kk', label: 'Қазақша' },
-    { code: 'uz', label: "O'zbekcha" },
-    { code: 'ky', label: 'Кыргызча' },
-    { code: 'tg', label: 'Тоҷикӣ' },
-]
-
-interface Dict {
+export interface Dict {
     meta: { title: string; description: string }
     features: string
     librariesMenu: { title: string }
@@ -247,7 +238,7 @@ const dictionaries: Record<LangCode, Dict> = {
             feedback: "Fikr-mulohaza",
             language: 'Til',
             copyright: '© 2026 Blue Player. Barcha huquqlar himoyalangan.',
-            theme: { system: 'Tizim mavzusi', light: "Yorug' mavzu", dark: 'Tunggi mavzu' },
+            theme: { system: 'Tizim mavzusi', light: "Yorug' mavzu", dark: 'Tungi mavzu' },
             credits: {
                 bass: 'BASS Audio Library © Un4seen',
                 bassfx: 'BASS FX © J0Bnik',
@@ -332,7 +323,7 @@ const dictionaries: Record<LangCode, Dict> = {
             product: 'Маҳсулот',
             legal: 'Ҳуқуқӣ',
             privacy: 'Сиёсати махфият',
-            feedback: 'Алоқаи баръакс',
+            feedback: 'Фикру мулоҳиза',
             language: 'Забон',
             copyright: '© 2026 Blue Player. Ҳамаи ҳуқуқ ҳифз шудааст.',
             theme: { system: 'Мавзӯи системавӣ', light: 'Мавзӯи равшан', dark: 'Мавзӯи торик' },
@@ -358,24 +349,27 @@ const dictionaries: Record<LangCode, Dict> = {
     },
 }
 
-const I18nContext = createContext<{ t: Dict; lang: LangCode; setLang: (l: LangCode) => void } | null>(null)
-
-export function I18nProvider({ children }: { children: ReactNode }) {
-    const [lang, setLang] = useState<LangCode>(() => (localStorage.getItem('lang') as LangCode) || 'ru')
-
-    useEffect(() => {
-        localStorage.setItem('lang', lang)
-        document.documentElement.lang = lang
-        const meta = dictionaries[lang].meta
-        document.title = meta.title
-        document.querySelector('meta[name="description"]')?.setAttribute('content', meta.description)
-    }, [lang])
-
-    return <I18nContext.Provider value={{ t: dictionaries[lang], lang, setLang }}>{children}</I18nContext.Provider>
+function isLangCode(value: string | null): value is LangCode {
+    return value !== null && Object.hasOwn(dictionaries, value)
 }
 
-export function useLang() {
-    const ctx = useContext(I18nContext)
-    if (!ctx) throw new Error('useLang must be used within I18nProvider')
-    return ctx
+export function I18nProvider({ children }: { children: ReactNode }) {
+    const [lang, setLang] = useState<LangCode>(() => {
+        const saved = readStorage('bp:lang')
+        return isLangCode(saved) ? saved : 'ru'
+    })
+
+    useEffect(() => {
+        writeStorage('bp:lang', lang)
+        const meta = dictionaries[lang].meta
+        document.documentElement.lang = lang
+        document.title = meta.title
+        document.querySelector('meta[name="description"]')?.setAttribute('content', meta.description)
+        document.querySelector('meta[property="og:title"]')?.setAttribute('content', meta.title)
+        document.querySelector('meta[property="og:description"]')?.setAttribute('content', meta.description)
+    }, [lang])
+
+    const value = useMemo(() => ({ t: dictionaries[lang], lang, setLang }), [lang])
+
+    return <I18nContext.Provider value={value}>{children}</I18nContext.Provider>
 }
