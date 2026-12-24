@@ -663,7 +663,7 @@ body {
   left: 50%;
   transform: translateX(-50%);
   min-width: 260px;
-    max-height: min(560px, calc(100vh - 96px));
+  max-height: min(560px, calc(100vh - 96px));
   overflow-y: auto;
   background: var(--menu-bg);
   border: 1px solid var(--border);
@@ -855,4 +855,25 @@ body {
   width: 0;
   height: 0;
   display: none;
+}
+
+.error-fallback {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 24px;
+  text-align: center;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.error-fallback h1 {
+  font-size: 1.6rem;
+}
+
+.error-fallback p {
+  color: var(--muted);
 }
