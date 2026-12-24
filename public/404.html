@@ -4,126 +4,13 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+    <script src="/blueplayer-web/static/theme.js"></script>
     <link rel="icon" type="image/png" href="/blueplayer-web/icon/icon-tab.png" />
     <link rel="apple-touch-icon" href="/blueplayer-web/icon/icon.png" />
-    <script>
-        (function () {
-            try {
-                var m = localStorage.getItem('theme') || 'system';
-                var dark = m === 'dark' || (m === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
-                document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-            } catch (e) {
-                document.documentElement.dataset.theme = 'dark';
-            }
-        })();
-    </script>
+    <link rel="stylesheet" href="/blueplayer-web/static/404.css" />
     <title>404 — Blue Player</title>
-    <style>
-        :root,
-        [data-theme='light'] {
-            color-scheme: light;
-            --bg: #ffffff;
-            --text: #1a1a1a;
-            --muted: #5f5f5f;
-        }
-
-        [data-theme='dark'] {
-            color-scheme: dark;
-            --bg: #101012;
-            --text: #e8e8e8;
-            --muted: #a0a0a0;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            -webkit-tap-highlight-color: transparent;
-        }
-
-        body {
-            background: var(--bg);
-            color: var(--text);
-            font-family: 'Segoe UI', system-ui, sans-serif;
-            line-height: 1.6;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 48px 20px;
-            text-align: center;
-        }
-
-        .wrap {
-            max-width: 560px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .logo-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            color: var(--text);
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 1.05rem;
-            margin-bottom: 40px;
-        }
-
-        .logo-icon {
-            width: 32px;
-            height: 32px;
-        }
-
-        .error-code {
-            font-size: clamp(4rem, 14vw, 7rem);
-            font-weight: 700;
-            line-height: 1;
-            letter-spacing: -0.03em;
-            margin-bottom: 12px;
-        }
-
-        .title {
-            font-size: 1.4rem;
-            font-weight: 700;
-            margin-bottom: 10px;
-        }
-
-        .subtitle {
-            color: var(--muted);
-            font-size: 1rem;
-            margin-bottom: 28px;
-            max-width: 420px;
-        }
-
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            color: var(--text);
-            text-decoration: underline;
-            text-underline-offset: 3px;
-            font-size: 0.95rem;
-            font-weight: 600;
-        }
-
-        .btn svg {
-            width: 16px;
-            height: 16px;
-        }
-
-        .feedback {
-            margin-top: 40px;
-            font-size: 0.85rem;
-            color: var(--muted);
-        }
-
-        .feedback a {
-            color: inherit;
-        }
-    </style>
 </head>
 
 <body>
@@ -152,78 +39,7 @@
             <a href="mailto:blueplayer.support@gmail.com">blueplayer.support@gmail.com</a>
         </p>
     </div>
-
-    <script>
-        (function () {
-            function apply() {
-                try {
-                    var m = localStorage.getItem('theme') || 'system';
-                    var dark = m === 'dark' || (m === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
-                    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-                } catch (e) { }
-            }
-            window.addEventListener('storage', apply);
-            window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', apply);
-        })();
-
-        (function () {
-            var translations = {
-                en: {
-                    title: 'Page not found',
-                    subtitle: "The page you're looking for doesn't exist or has been moved. Let's get you back to the music.",
-                    backHome: 'Back to Home',
-                    contact: 'Questions?'
-                },
-                ru: {
-                    title: 'Страница не найдена',
-                    subtitle: 'Страница, которую вы ищете, не существует или была перемещена. Давайте вернёмся к музыке.',
-                    backHome: 'На главную',
-                    contact: 'Вопросы?'
-                },
-                tr: {
-                    title: 'Sayfa bulunamadı',
-                    subtitle: 'Aradığınız sayfa mevcut değil veya taşınmış. Müziğe geri dönelim.',
-                    backHome: 'Ana Sayfa',
-                    contact: 'Sorularınız mı var?'
-                },
-                kk: {
-                    title: 'Бет табылмады',
-                    subtitle: 'Іздеген бетіңіз жоқ немесе көшірілген. Музыкаға оралайық.',
-                    backHome: 'Басты бет',
-                    contact: 'Сұрақтар?'
-                },
-                uz: {
-                    title: 'Sahifa topilmadi',
-                    subtitle: "Qidirayotgan sahifangiz mavjud emas yoki ko'chirilgan. Musiqaga qaytaylik.",
-                    backHome: 'Bosh sahifa',
-                    contact: 'Savollar?'
-                },
-                ky: {
-                    title: 'Барак табылган жок',
-                    subtitle: 'Сиз издеген барак жок же которулган. Музыкага кайталы.',
-                    backHome: 'Башкы бет',
-                    contact: 'Суроолор?'
-                },
-                tg: {
-                    title: 'Саҳифа ёфт нашуд',
-                    subtitle: 'Саҳифае, ки меҷӯед, вуҷуд надорад ё кӯчонида шудааст. Биёед ба мусиқӣ баргардем.',
-                    backHome: 'Саҳифаи асосӣ',
-                    contact: 'Саволҳо?'
-                }
-            };
-            var lang = 'en';
-            try {
-                var saved = localStorage.getItem('lang');
-                if (saved && translations[saved]) lang = saved;
-            } catch (e) { }
-            var t = translations[lang];
-            document.querySelectorAll('[data-i18n]').forEach(function (el) {
-                var key = el.getAttribute('data-i18n');
-                if (t[key]) el.textContent = t[key];
-            });
-            document.documentElement.lang = lang;
-        })();
-    </script>
+    <script src="/blueplayer-web/static/404.js"></script>
 </body>
 
 </html>

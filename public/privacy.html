@@ -3,21 +3,13 @@
 
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <script src="./static/theme.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="./icon/icon-tab.png" />
   <link rel="apple-touch-icon" href="./icon/icon.png" />
   <title>Privacy Policy — Blue Player</title>
-  <script>
-    (function () {
-      try {
-        var m = localStorage.getItem('theme') || 'system';
-        var dark = m === 'dark' || (m === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
-        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-      } catch (e) {
-        document.documentElement.dataset.theme = 'dark';
-      }
-    })();
-  </script>
   <link rel="stylesheet" href="./docs.css" />
 </head>
 
@@ -39,7 +31,9 @@
         <strong>We do not collect, receive or store your personal data on our servers.</strong> Blue Player is a local
         music player. It has no accounts, no registration, no advertising, no payments and no analytics. Your music
         library, playlists, favorites, bookmarks, play statistics and settings are stored only on your device and never
-        leave it unless you turn Internet access on. In shuffle mode Blue Player also learns from how you listen, so it can suggest a few tracks from your queue. That learning is stored only on your device too; see "Shuffle suggestions (Phantom)" below.
+        leave it unless you turn Internet access on. In shuffle mode Blue Player also learns from how you listen, so it
+        can suggest a few tracks from your queue. That learning is stored only on your device too; see "Shuffle
+        suggestions (Phantom)" below.
       </div>
       <p>Internet access is off by default. While it is off, Blue Player sends no requests to any server and shows no
         images from the internet. If you turn it on in Settings → Advanced, the track title and artist name, or only the
@@ -71,7 +65,8 @@
           </tr>
           <tr>
             <td>Stored on device</td>
-            <td>Your library index, playlists, favorites, bookmarks, play statistics, shuffle suggestion data, app and equalizer
+            <td>Your library index, playlists, favorites, bookmarks, play statistics, shuffle suggestion data, app and
+              equalizer
               settings, and downloaded cover/artist images. See the next section.</td>
           </tr>
           <tr>
@@ -316,7 +311,9 @@
         Sazlamalar → Giňeldilen bölüminde açsaňyz, sazlaryň ady we ýerine ýetiriji sanawdaky üçünji tarap hyzmatlaryna
         iberilýär. Bu hyzmatlar IP-adresiňizi görüp biler. Biz siziň şahsy maglumatlaryňyzy ýygnamaýarys, kabul
         etmeýäris
-        we saklamaýarys. Shuffle režiminde programma diňleýşiňize görä käbir sazlary teklip edýär; bu maglumatlar diňe enjamyňyzda saklanýar we hiç ýere iberilmeýär. Olary Sazlamalar → Giňeldilen bölüminden arassalap bilersiňiz. Programma Google Play-iň täze çäklendirmelerine degişli bolan rugsatlary (Location, Contacts,
+        we saklamaýarys. Shuffle režiminde programma diňleýşiňize görä käbir sazlary teklip edýär; bu maglumatlar diňe
+        enjamyňyzda saklanýar we hiç ýere iberilmeýär. Olary Sazlamalar → Giňeldilen bölüminden arassalap bilersiňiz.
+        Programma Google Play-iň täze çäklendirmelerine degişli bolan rugsatlary (Location, Contacts,
         Call Log, SMS, Local Network, All Files Access) ulanmaýar.</p>
     </div>
 
@@ -329,25 +326,15 @@
         его включите, для поиска обложек отправляются название трека и исполнитель, а для фото исполнителей — только имя
         исполнителя. Эти данные уходят сторонним сервисам из списка выше, и они видят IP-адрес. Режим «только Wi-Fi»
         действует на все запросы, все запросы идут по HTTPS. Выключить можно в Настройки → Дополнительно. Мы не получаем
-        и не храним ваши данные. В режиме shuffle приложение учится на ваших прослушиваниях и иногда предлагает треки из текущей очереди. Эти данные тоже хранятся только на устройстве и никуда не отправляются. Стереть их можно в Настройки → Дополнительно → Сброс. Приложение не использует разрешения, ограниченные новыми политиками Google Play
+        и не храним ваши данные. В режиме shuffle приложение учится на ваших прослушиваниях и иногда предлагает треки из
+        текущей очереди. Эти данные тоже хранятся только на устройстве и никуда не отправляются. Стереть их можно в
+        Настройки → Дополнительно → Сброс. Приложение не использует разрешения, ограниченные новыми политиками Google
+        Play
         (Location, Contacts, Call Log, SMS, Local Network, All Files Access), поэтому никакие декларации в Play Console
         не требуются.</p>
     </div>
     <a class="back-link" href="./index.html">← Back to Blue Player</a>
   </div>
-  <script>
-    (function () {
-      function apply() {
-        try {
-          var m = localStorage.getItem('theme') || 'system';
-          var dark = m === 'dark' || (m === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
-          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-        } catch (e) { }
-      }
-      window.addEventListener('storage', apply);
-      window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', apply);
-    })();
-  </script>
 </body>
 
 </html>
