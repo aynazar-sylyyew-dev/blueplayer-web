@@ -1,18 +1,27 @@
-import { useEffect, useRef, useState } from 'react'
-import { useLang } from '../i18n'
+import { useEffect, useId, useRef, useState } from 'react'
+import { useLang } from '../i18n-context'
 
 export default function LibrariesMenu({ compact = false }: { compact?: boolean }) {
     const { t } = useLang()
     const [open, setOpen] = useState(false)
     const ref = useRef<HTMLDivElement>(null)
+    const menuId = useId()
 
     useEffect(() => {
-        const onClick = (e: MouseEvent) => {
+        if (!open) return
+        const onPointer = (e: PointerEvent) => {
             if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false)
         }
-        document.addEventListener('mousedown', onClick)
-        return () => document.removeEventListener('mousedown', onClick)
-    }, [])
+        const onKey = (e: KeyboardEvent) => {
+            if (e.key === 'Escape') setOpen(false)
+        }
+        document.addEventListener('pointerdown', onPointer)
+        document.addEventListener('keydown', onKey)
+        return () => {
+            document.removeEventListener('pointerdown', onPointer)
+            document.removeEventListener('keydown', onKey)
+        }
+    }, [open])
 
     const libraries = [
         { name: t.footer.credits.bass, url: 'https://www.un4seen.com' },
@@ -33,10 +42,11 @@ export default function LibrariesMenu({ compact = false }: { compact?: boolean }
     return (
         <div className="libs-switch" ref={ref}>
             <button
+                type="button"
                 className={'libs-toggle' + (compact ? ' compact' : '')}
                 onClick={() => setOpen((o) => !o)}
-                aria-haspopup="listbox"
                 aria-expanded={open}
+                aria-controls={menuId}
             >
                 <svg className="globe" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
@@ -46,7 +56,7 @@ export default function LibrariesMenu({ compact = false }: { compact?: boolean }
                 {!compact && <span>{t.librariesMenu.title}</span>}
             </button>
             {open && (
-                <ul className="libs-menu" role="listbox">
+                <ul className="libs-menu" id={menuId}>
                     {libraries.map((lib) => (
                         <li key={lib.name}>
                             {lib.url ? (
@@ -69,7 +79,7 @@ export default function LibrariesMenu({ compact = false }: { compact?: boolean }
                                     </svg>
                                 </a>
                             ) : (
-                                <span className="libs-option no-link" onClick={() => setOpen(false)}>
+                                <span className="libs-option no-link">
                                     <span>{lib.name}</span>
                                 </span>
                             )}
