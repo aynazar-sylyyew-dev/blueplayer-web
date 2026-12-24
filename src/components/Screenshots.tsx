@@ -1,5 +1,5 @@
-import { useLang } from '../i18n'
-import { useTheme } from '../theme'
+import { useLang } from '../i18n-context'
+import { useTheme } from '../theme-context'
 import Phone from './Phone'
 import { screenshotsFor } from '../screenshots'
 
@@ -19,7 +19,7 @@ export default function Screenshots() {
                         </div>
                         <div className="showcase-phone reveal">
                             <Phone>
-                                <img src={src} alt={t.showcase[i].title} />
+                                <img src={src} alt={t.showcase[i].title} loading="lazy" decoding="async" />
                             </Phone>
                         </div>
                     </div>
