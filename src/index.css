@@ -877,3 +877,77 @@ body {
 .error-fallback p {
   color: var(--muted);
 }
+
+.hero,
+.showcase {
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+@media (pointer: coarse) and (prefers-reduced-motion: no-preference) {
+  html:has(.hero) {
+    scroll-snap-type: y proximity;
+  }
+
+  .hero,
+  .showcase {
+    scroll-snap-align: start;
+  }
+
+  footer.footer {
+    scroll-snap-align: end;
+  }
+}
+
+html {
+  overscroll-behavior-x: none;
+}
+
+.hero,
+.showcase {
+  box-sizing: border-box;
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+@media (min-width: 900px) {
+  .hero {
+    display: flex;
+    align-items: center;
+    min-height: calc(100svh - 65px);
+    padding: 40px 0;
+  }
+
+  .hero-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    align-content: center;
+    column-gap: 56px;
+    text-align: left;
+  }
+
+  .hero-inner>h1,
+  .hero-inner>p,
+  .hero-inner>.hero-actions {
+    grid-column: 1;
+  }
+
+  .hero-inner>.hero-phone {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+  }
+
+  .hero-phone .phone {
+    width: calc((min(668px, 100svh - 153px) - 22px) * 9 / 19.5 + 22px);
+  }
+
+  .showcase {
+    display: flex;
+    align-items: center;
+  }
+
+  .showcase-phone .phone {
+    width: calc((min(624px, 100svh - 164px) - 22px) * 9 / 19.5 + 22px);
+  }
+}
