@@ -87,3 +87,12 @@ test('static pages load without errors', async ({ page }) => {
         expect(errors, path).toEqual([])
     }
 })
+
+test('home shows Android and a coming-soon label without a store link', async ({ page }) => {
+    const errors = trackErrors(page)
+    await page.goto('./')
+    await expect(page.locator('.store-badge')).toHaveText('Android')
+    await expect(page.locator('.store-soon')).toContainText('Скоро в Google Play')
+    await expect(page.locator('a[href*="play.google"], a[href*="rustore"]')).toHaveCount(0)
+    expect(errors).toEqual([])
+})
