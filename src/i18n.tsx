@@ -361,16 +361,71 @@ const dictionaries: Record<LangCode, Dict> = {
         },
         librariesMenu: { title: 'Китобхонаҳои истифодашуда' },
     },
+    tk: {
+        meta: {
+            title: 'Blue Player — mugt aýdym pleýeri',
+            description: 'Blue Player — mugt aýdym pleýeri: halaýan trekleriňizi reklamasyz we abunasyz diňläň.',
+        },
+        features: 'Mümkinçilikler',
+        hero: {
+            title: 'Blue Player — siziň aýdym pleýeriňiz',
+            subtitle: 'Halaýan trekleriňizi oflaýn diňläň. Çalt, ýeňil we doly mugt — reklamasyz, abunasyz.',
+            badge: 'Android',
+            soon: 'Ýakynda Google Play-de',
+        },
+        showcase: [
+            { title: 'Häzir çalynýar', text: 'Albom suraty, tolkun we çalşyryş dolandyryjylary — hemmesi bir seretmekde.' },
+            { title: 'Trek kitaphanasy', text: 'Tutuş kitaphanaňyz gözleg, halanýan trekler we soňky trekler bilen çalt giriş.' },
+            { title: 'Ekwalaýzer', text: 'Sesi ýakyndan sazlaň: balans, preamp we öz sazlamalaryňyz bilen ekwalaýzer.' },
+        ],
+        footer: {
+            description: 'Halaýan trekleriňiz üçin mugt aýdym pleýeri.',
+            product: 'Önüm',
+            legal: 'Hukuki',
+            privacy: 'Gizlinlik syýasaty',
+            feedback: 'Pikir',
+            language: 'Dil',
+            copyright: '© 2026 Blue Player. Ähli hukuklar goralýar.',
+            theme: { system: 'Ulgam temasy', light: 'Açyk tema', dark: 'Garaňky tema' },
+            credits: {
+                bass: 'BASS Audio Library © Un4seen',
+                bassfx: 'BASS FX © J0Bnik',
+                waveform: 'Blue Player Waveform Extractor © Aýnazar Sylyýew',
+                echo: 'Blue Player Stereo Echo © Aýnazar Sylyýew',
+                slowed_reverb: 'Blue Player Slowed Reverb © Aýnazar Sylyýew',
+                taglib: 'TagLib © Scott Wheeler',
+                taglib_android: 'TagLib Android üçin © Kyant0',
+                glide: 'Glide © Google · Sam Judd · BSD-2-Clause',
+                itunes: 'iTunes Search API',
+                deezer: 'Deezer API',
+                musicbrainz: 'MusicBrainz & Cover Art Archive',
+                lastfm: 'Last.fm',
+                wikipedia: 'Wikipedia',
+            },
+            terms: 'Ulanyş şertleri',
+            disclaimer: 'Jogapkärçilik we DMCA',
+        },
+        librariesMenu: { title: 'Ulanylan kitaphanalar' },
+    },
 }
 
 function isLangCode(value: string | null): value is LangCode {
     return value !== null && Object.hasOwn(dictionaries, value)
 }
 
+function detectLang(): LangCode {
+    const tags = navigator.languages?.length ? navigator.languages : [navigator.language]
+    for (const tag of tags) {
+        const code = tag.toLowerCase().split('-')[0]
+        if (isLangCode(code)) return code
+    }
+    return 'en'
+}
+
 export function I18nProvider({ children }: { children: ReactNode }) {
     const [lang, setLang] = useState<LangCode>(() => {
         const saved = readStorage('bp:lang')
-        return isLangCode(saved) ? saved : 'ru'
+        return isLangCode(saved) ? saved : detectLang()
     })
 
     useEffect(() => {

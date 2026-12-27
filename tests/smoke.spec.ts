@@ -30,7 +30,7 @@ test('recovers from an unknown language in storage', async ({ page }) => {
     await page.evaluate(() => localStorage.setItem('bp:lang', 'xx'))
     await page.reload()
     await expect(page.locator('h1')).toBeVisible()
-    await expect(page.locator('html')).toHaveAttribute('lang', 'ru')
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en')
     expect(errors).toEqual([])
 })
 
@@ -91,8 +91,46 @@ test('static pages load without errors', async ({ page }) => {
 test('home shows Android and a coming-soon label without a store link', async ({ page }) => {
     const errors = trackErrors(page)
     await page.goto('./')
+    await page.evaluate(() => localStorage.setItem('bp:lang', 'ru'))
+    await page.reload()
     await expect(page.locator('.store-badge')).toHaveText('Android')
     await expect(page.locator('.store-soon')).toContainText('Скоро в Google Play')
     await expect(page.locator('a[href*="play.google"], a[href*="rustore"]')).toHaveCount(0)
     expect(errors).toEqual([])
+})
+
+test.describe('first visit language detection', () => {
+    test.use({ locale: 'tk-TM' })
+
+    test('uses Turkmen when the browser is set to Turkmen', async ({ page }) => {
+        await page.goto('./')
+        await expect(page.locator('html')).toHaveAttribute('lang', 'tk')
+        await expect(page.locator('h1')).toContainText('aýdym pleýeriňiz')
+    })
+
+    test('keeps the saved choice on the next visit', async ({ page }) => {
+        await page.goto('./')
+        await page.locator('.header .lang-toggle').click()
+        await page.locator('.header .lang-option', { hasText: 'English' }).click()
+        await page.reload()
+        await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+    })
+})
+
+test.describe('russian browser', () => {
+    test.use({ locale: 'ru-RU' })
+
+    test('uses Russian when the browser is set to Russian', async ({ page }) => {
+        await page.goto('./')
+        await expect(page.locator('html')).toHaveAttribute('lang', 'ru')
+    })
+})
+
+test.describe('unsupported browser language', () => {
+    test.use({ locale: 'de-DE' })
+
+    test('falls back to English', async ({ page }) => {
+        await page.goto('./')
+        await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+    })
 })
