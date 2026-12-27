@@ -31,7 +31,22 @@ export default function Hero() {
                     </div>
                 </div>
                 <div className="hero-phone reveal">
-                    <Phone>
+                    <Phone
+                        footer={
+                            <div className="phone-dots">
+                                {shots.map((_, i) => (
+                                    <button
+                                        key={i}
+                                        type="button"
+                                        className={i === index ? 'dot active' : 'dot'}
+                                        onClick={() => setIndex(i)}
+                                        aria-label={t.showcase[i].title}
+                                        aria-current={i === index ? 'true' : undefined}
+                                    />
+                                ))}
+                            </div>
+                        }
+                    >
                         {shots.map((src, i) => (
                             <img
                                 key={src}
@@ -42,18 +57,6 @@ export default function Hero() {
                                 decoding="async"
                             />
                         ))}
-                        <div className="phone-dots">
-                            {shots.map((_, i) => (
-                                <button
-                                    key={i}
-                                    type="button"
-                                    className={i === index ? 'dot active' : 'dot'}
-                                    onClick={() => setIndex(i)}
-                                    aria-label={t.showcase[i].title}
-                                    aria-current={i === index ? 'true' : undefined}
-                                />
-                            ))}
-                        </div>
                     </Phone>
                 </div>
             </div>
