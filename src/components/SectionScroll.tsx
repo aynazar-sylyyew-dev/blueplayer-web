@@ -61,6 +61,19 @@ export function SectionScroll() {
             return down ? points.find((p) => p > from + EDGE) : [...points].reverse().find((p) => p < from - EDGE)
         }
 
+        const scrollsInside = (el: Element | null, dir: number): boolean => {
+            for (let node: Element | null = el; node && node !== document.documentElement; node = node.parentElement) {
+                const style = getComputedStyle(node)
+                if (/(auto|scroll)/.test(style.overflowY) && node.scrollHeight > node.clientHeight + 1) {
+                    const atEdge = dir > 0
+                        ? node.scrollTop + node.clientHeight >= node.scrollHeight - 1
+                        : node.scrollTop <= 0
+                    if (!atEdge) return true
+                }
+            }
+            return false
+        }
+
         const stop = () => {
             if (frame) cancelAnimationFrame(frame)
             frame = 0
@@ -101,6 +114,7 @@ export function SectionScroll() {
             if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return
             const dir = Math.sign(e.deltaY)
             if (!dir) return
+            if (scrollsInside(e.target as Element, dir)) return
             if (busy) {
                 if (dir === lastDir) {
                     e.preventDefault()
