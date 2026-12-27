@@ -285,26 +285,23 @@ body {
   transform: translateY(-2px);
 }
 
-.hero-phone .phone {
-  width: 320px;
-}
-
 .phone {
+  position: relative;
   width: 300px;
   margin: 0 auto;
-  padding: 10px;
-  border-radius: 48px;
-  background: #232327;
+  padding: 16px 8px;
+  border-radius: 36px;
+  background: #1f1f23;
   border: 1px solid #3a3a3f;
   box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55);
 }
 
 .phone-screen {
   position: relative;
-  border-radius: 38px;
+  border-radius: 24px;
   overflow: hidden;
   background: #000;
-  aspect-ratio: 9 / 19.5;
+  aspect-ratio: 1 / 2;
 }
 
 .phone-content {
@@ -330,57 +327,26 @@ body {
   opacity: 1;
 }
 
-.phone-island {
+.phone-camera {
   position: absolute;
-  top: 12px;
+  top: 5px;
   left: 50%;
   transform: translateX(-50%);
-  width: 86px;
-  height: 24px;
-  border-radius: 999px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
   background: #000;
-  z-index: 3;
-}
-
-.phone-status {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 14px 24px 10px;
   z-index: 2;
-  color: #fff;
-  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0));
-}
-
-.phone-time {
-  font-size: 13px;
-  font-weight: 700;
-}
-
-.phone-icons {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-}
-
-.phone-icons svg {
-  display: block;
-  fill: #fff;
 }
 
 .phone-dots {
   position: absolute;
-  bottom: 12px;
+  bottom: 4px;
   left: 0;
   right: 0;
   display: flex;
   justify-content: center;
   gap: 6px;
-  z-index: 4;
 }
 
 .dot {
@@ -940,7 +906,7 @@ html {
   }
 
   .hero-phone .phone {
-    width: calc((min(668px, 100svh - 153px) - 22px) * 9 / 19.5 + 22px);
+    width: calc((min(668px, 100svh - 153px) + 2px) / 2);
   }
 
   .showcase {
@@ -950,7 +916,7 @@ html {
   }
 
   .showcase-phone .phone {
-    width: calc((min(624px, 100svh - 130px) - 22px) * 9 / 19.5 + 22px);
+    width: calc((min(624px, 100svh - 130px) + 2px) / 2);
   }
 }
 
