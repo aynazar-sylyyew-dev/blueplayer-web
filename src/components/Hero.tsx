@@ -19,14 +19,16 @@ export default function Hero() {
     return (
         <section className="hero" id="top">
             <div className="container hero-inner">
-                <h1 className="reveal">{t.hero.title}</h1>
-                <p className="reveal">{t.hero.subtitle}</p>
-                <div className="hero-actions reveal">
-                    <a className="btn btn-primary" href="#features">{t.features}</a>
-                    <span className="store-soon">
-                        <span className="store-badge">{t.hero.badge}</span>
-                        {t.hero.soon}
-                    </span>
+                <div className="hero-copy">
+                    <h1 className="reveal">{t.hero.title}</h1>
+                    <p className="reveal">{t.hero.subtitle}</p>
+                    <div className="hero-actions reveal">
+                        <a className="btn btn-primary" href="#features">{t.features}</a>
+                        <span className="store-soon">
+                            <span className="store-badge">{t.hero.badge}</span>
+                            {t.hero.soon}
+                        </span>
+                    </div>
                 </div>
                 <div className="hero-phone reveal">
                     <Phone>

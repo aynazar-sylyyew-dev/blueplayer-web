@@ -922,20 +922,21 @@ html {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
-    align-content: center;
     column-gap: 56px;
     text-align: left;
   }
 
-  .hero-inner>h1,
-  .hero-inner>p,
-  .hero-inner>.hero-actions {
-    grid-column: 1;
+  .hero-copy {
+    justify-self: start;
+  }
+
+  .hero-copy .hero-actions {
+    justify-content: flex-start;
+    margin-bottom: 0;
   }
 
   .hero-inner>.hero-phone {
     grid-column: 2;
-    grid-row: 1 / span 3;
   }
 
   .hero-phone .phone {
@@ -945,10 +946,11 @@ html {
   .showcase {
     display: flex;
     align-items: center;
+    padding: 80px 0 48px;
   }
 
   .showcase-phone .phone {
-    width: calc((min(624px, 100svh - 164px) - 22px) * 9 / 19.5 + 22px);
+    width: calc((min(624px, 100svh - 130px) - 22px) * 9 / 19.5 + 22px);
   }
 }
 
@@ -978,4 +980,8 @@ html {
   font-size: 0.72rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+}
+
+.hero-copy {
+  width: 100%;
 }
