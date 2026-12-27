@@ -47,7 +47,7 @@ const dictionaries: Record<LangCode, Dict> = {
         features: 'Features',
         hero: {
             title: 'Blue Player — your music player',
-            subtitle: 'Listen to your favorite tracks offline and online. Fast, lightweight and completely free — no ads, no subscriptions.',
+            subtitle: 'Listen to your favorite tracks offline. Fast, lightweight and completely free — no ads, no subscriptions.',
             badge: 'Android',
             soon: 'Coming soon on Google Play',
         },
@@ -93,7 +93,7 @@ const dictionaries: Record<LangCode, Dict> = {
         features: 'Возможности',
         hero: {
             title: 'Blue Player — твой музыкальный плеер',
-            subtitle: 'Слушай любимые треки офлайн и онлайн. Быстрый, лёгкий и полностью бесплатный — без рекламы и подписок.',
+            subtitle: 'Слушай любимые треки офлайн. Быстрый, лёгкий и полностью бесплатный — без рекламы и подписок.',
             badge: 'Android',
             soon: 'Скоро в Google Play',
         },
@@ -139,7 +139,7 @@ const dictionaries: Record<LangCode, Dict> = {
         features: 'Özellikler',
         hero: {
             title: 'Blue Player — sizin müzik oynatıcınız',
-            subtitle: 'Favori parçalarınızı çevrim dışı ve çevrim içi dinleyin. Hızlı, hafif ve tamamen ücretsiz — reklamsız, aboneliksiz.',
+            subtitle: 'Favori parçalarınızı çevrim dışı dinleyin. Hızlı, hafif ve tamamen ücretsiz — reklamsız, aboneliksiz.',
             badge: 'Android',
             soon: 'Google Play\'de yakında',
         },
@@ -185,7 +185,7 @@ const dictionaries: Record<LangCode, Dict> = {
         features: 'Мүмкіндіктер',
         hero: {
             title: 'Blue Player — сенің музыкалық плеерің',
-            subtitle: 'Сүйікті тректеріңді офлайн және онлайн тыңда. Жылдам, жеңіл және толығымен тегін — жарнамасыз, жазылымсыз.',
+            subtitle: 'Сүйікті тректеріңді офлайн тыңда. Жылдам, жеңіл және толығымен тегін — жарнамасыз, жазылымсыз.',
             badge: 'Android',
             soon: 'Жақында Google Play-де',
         },
@@ -231,7 +231,7 @@ const dictionaries: Record<LangCode, Dict> = {
         features: 'Imkoniyatlar',
         hero: {
             title: 'Blue Player — sizning musiqiy pleyeringiz',
-            subtitle: "Sevimli treklaringizni oflayn va onlayn tinglang. Tez, yengil va butunlay bepul — reklamasiz, obunasiz.",
+            subtitle: "Sevimli treklaringizni oflayn tinglang. Tez, yengil va butunlay bepul — reklamasiz, obunasiz.",
             badge: 'Android',
             soon: 'Tez orada Google Play\'da',
         },
@@ -277,7 +277,7 @@ const dictionaries: Record<LangCode, Dict> = {
         features: 'Мүмкүнчүлүктөр',
         hero: {
             title: 'Blue Player — сенин музыкалык плеериң',
-            subtitle: 'Сүйүктүү тректериңди офлайн жана онлайн ук. Тез, жеңил жана толугу менен акысыз — жарнамасыз, жазылуусуз.',
+            subtitle: 'Сүйүктүү тректериңди офлайн ук. Тез, жеңил жана толугу менен акысыз — жарнамасыз, жазылуусуз.',
             badge: 'Android',
             soon: 'Жакында Google Play до',
         },
@@ -323,7 +323,7 @@ const dictionaries: Record<LangCode, Dict> = {
         features: 'Имконот',
         hero: {
             title: 'Blue Player — плеери мусиқии шумо',
-            subtitle: 'Трекҳои дӯстдоштаатонро офлайн ва онлайн гӯш кунед. Тез, сабук ва комилан ройгон — бе реклама ва бе обуна.',
+            subtitle: 'Трекҳои дӯстдоштаатонро офлайн гӯш кунед. Тез, сабук ва комилан ройгон — бе реклама ва бе обуна.',
             badge: 'Android',
             soon: 'Ба зудӣ дар Google Play',
         },
