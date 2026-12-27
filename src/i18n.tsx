@@ -7,7 +7,7 @@ export interface Dict {
     meta: { title: string; description: string }
     features: string
     librariesMenu: { title: string }
-    hero: { title: string; subtitle: string }
+    hero: { title: string; subtitle: string; badge: string; soon: string }
     showcase: { title: string; text: string }[]
     footer: {
         description: string
@@ -48,6 +48,8 @@ const dictionaries: Record<LangCode, Dict> = {
         hero: {
             title: 'Blue Player — your music player',
             subtitle: 'Listen to your favorite tracks offline and online. Fast, lightweight and completely free — no ads, no subscriptions.',
+            badge: 'Android',
+            soon: 'Coming soon on Google Play',
         },
         showcase: [
             { title: 'Now playing', text: 'Album art, waveform and playback controls — everything you need at a glance.' },
@@ -92,6 +94,8 @@ const dictionaries: Record<LangCode, Dict> = {
         hero: {
             title: 'Blue Player — твой музыкальный плеер',
             subtitle: 'Слушай любимые треки офлайн и онлайн. Быстрый, лёгкий и полностью бесплатный — без рекламы и подписок.',
+            badge: 'Android',
+            soon: 'Скоро в Google Play',
         },
         showcase: [
             { title: 'Сейчас играет', text: 'Обложка альбома, волна и управление воспроизведением — всё нужное на одном экране.' },
@@ -136,6 +140,8 @@ const dictionaries: Record<LangCode, Dict> = {
         hero: {
             title: 'Blue Player — sizin müzik oynatıcınız',
             subtitle: 'Favori parçalarınızı çevrim dışı ve çevrim içi dinleyin. Hızlı, hafif ve tamamen ücretsiz — reklamsız, aboneliksiz.',
+            badge: 'Android',
+            soon: 'Google Play\'de yakında',
         },
         showcase: [
             { title: 'Şimdi çalıyor', text: 'Albüm kapağı, dalga formu ve oynatma kontrolleri — ihtiyacın olan her şey tek ekranda.' },
@@ -180,6 +186,8 @@ const dictionaries: Record<LangCode, Dict> = {
         hero: {
             title: 'Blue Player — сенің музыкалық плеерің',
             subtitle: 'Сүйікті тректеріңді офлайн және онлайн тыңда. Жылдам, жеңіл және толығымен тегін — жарнамасыз, жазылымсыз.',
+            badge: 'Android',
+            soon: 'Жақында Google Play-де',
         },
         showcase: [
             { title: 'Қазір ойнатылуда', text: 'Альбом мұқабасы, толқын және ойнатуды басқару — бәрі бір экранда.' },
@@ -224,6 +232,8 @@ const dictionaries: Record<LangCode, Dict> = {
         hero: {
             title: 'Blue Player — sizning musiqiy pleyeringiz',
             subtitle: "Sevimli treklaringizni oflayn va onlayn tinglang. Tez, yengil va butunlay bepul — reklamasiz, obunasiz.",
+            badge: 'Android',
+            soon: 'Tez orada Google Play\'da',
         },
         showcase: [
             { title: 'Hozir ijro etilmoqda', text: "Albom muqovasi, to'lqin va ijro bosharuvi — barchasi bir ekranda." },
@@ -268,6 +278,8 @@ const dictionaries: Record<LangCode, Dict> = {
         hero: {
             title: 'Blue Player — сенин музыкалык плеериң',
             subtitle: 'Сүйүктүү тректериңди офлайн жана онлайн ук. Тез, жеңил жана толугу менен акысыз — жарнамасыз, жазылуусуз.',
+            badge: 'Android',
+            soon: 'Жакында Google Play до',
         },
         showcase: [
             { title: 'Азыр ойнотулууда', text: 'Альбом мукабасы, толкун жана ойнотуону башкаруу — баары бир экранда.' },
@@ -312,6 +324,8 @@ const dictionaries: Record<LangCode, Dict> = {
         hero: {
             title: 'Blue Player — плеери мусиқии шумо',
             subtitle: 'Трекҳои дӯстдоштаатонро офлайн ва онлайн гӯш кунед. Тез, сабук ва комилан ройгон — бе реклама ва бе обуна.',
+            badge: 'Android',
+            soon: 'Ба зудӣ дар Google Play',
         },
         showcase: [
             { title: 'Ҳоло пахш мешавад', text: 'Муқоваи албом, мавҷ ва идораи пахш — ҳама чиз дар як экран.' },

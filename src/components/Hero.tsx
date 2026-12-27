@@ -23,6 +23,10 @@ export default function Hero() {
                 <p className="reveal">{t.hero.subtitle}</p>
                 <div className="hero-actions reveal">
                     <a className="btn btn-primary" href="#features">{t.features}</a>
+                    <span className="store-soon">
+                        <span className="store-badge">{t.hero.badge}</span>
+                        {t.hero.soon}
+                    </span>
                 </div>
                 <div className="hero-phone reveal">
                     <Phone>
