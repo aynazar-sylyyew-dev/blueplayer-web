@@ -32,7 +32,6 @@ export interface Dict {
             itunes: string
             deezer: string
             musicbrainz: string
-            lastfm: string
             wikipedia: string
         }
     }
@@ -77,7 +76,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 itunes: 'iTunes Search API',
                 deezer: 'Deezer API',
                 musicbrainz: 'MusicBrainz & Cover Art Archive',
-                lastfm: 'Last.fm',
                 wikipedia: 'Wikipedia',
             },
             terms: 'Terms of Service',
@@ -123,7 +121,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 itunes: 'iTunes Search API',
                 deezer: 'Deezer API',
                 musicbrainz: 'MusicBrainz & Cover Art Archive',
-                lastfm: 'Last.fm',
                 wikipedia: 'Wikipedia',
             },
             terms: 'Условия использования',
@@ -169,7 +166,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 itunes: 'iTunes Search API',
                 deezer: 'Deezer API',
                 musicbrainz: 'MusicBrainz & Cover Art Archive',
-                lastfm: 'Last.fm',
                 wikipedia: 'Wikipedia',
             },
             terms: 'Kullanım Koşulları',
@@ -215,7 +211,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 itunes: 'iTunes Search API',
                 deezer: 'Deezer API',
                 musicbrainz: 'MusicBrainz & Cover Art Archive',
-                lastfm: 'Last.fm',
                 wikipedia: 'Wikipedia',
             },
             terms: 'Пайдалану шарттары',
@@ -261,7 +256,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 itunes: 'iTunes Search API',
                 deezer: 'Deezer API',
                 musicbrainz: 'MusicBrainz & Cover Art Archive',
-                lastfm: 'Last.fm',
                 wikipedia: 'Wikipedia',
             },
             terms: "Foydalanish shartlari",
@@ -307,7 +301,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 itunes: 'iTunes Search API',
                 deezer: 'Deezer API',
                 musicbrainz: 'MusicBrainz & Cover Art Archive',
-                lastfm: 'Last.fm',
                 wikipedia: 'Wikipedia',
             },
             terms: 'Колдонуу шарттары',
@@ -353,7 +346,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 itunes: 'iTunes Search API',
                 deezer: 'Deezer API',
                 musicbrainz: 'MusicBrainz & Cover Art Archive',
-                lastfm: 'Last.fm',
                 wikipedia: 'Wikipedia',
             },
             terms: 'Шартҳои истифода',
@@ -399,7 +391,6 @@ const dictionaries: Record<LangCode, Dict> = {
                 itunes: 'iTunes Search API',
                 deezer: 'Deezer API',
                 musicbrainz: 'MusicBrainz & Cover Art Archive',
-                lastfm: 'Last.fm',
                 wikipedia: 'Wikipedia',
             },
             terms: 'Ulanyş şertleri',

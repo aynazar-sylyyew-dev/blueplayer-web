@@ -35,7 +35,6 @@ export default function LibrariesMenu({ compact = false }: { compact?: boolean }
         { name: t.footer.credits.itunes, url: 'https://developer.apple.com/itunes/' },
         { name: t.footer.credits.deezer, url: 'https://deezer.com' },
         { name: t.footer.credits.musicbrainz, url: 'https://musicbrainz.org' },
-        { name: t.footer.credits.lastfm, url: 'https://last.fm' },
         { name: t.footer.credits.wikipedia, url: 'https://wikipedia.org' },
     ]
 

@@ -18,7 +18,6 @@ const creditKeys = [
     'itunes',
     'deezer',
     'musicbrainz',
-    'lastfm',
     'wikipedia',
 ] as const
 
@@ -63,7 +62,6 @@ const creditIcons: Record<CreditKey, ReactNode> = {
             <path d="M4 6v6c0 1.66 3.58 3 8 3s8-1.34 8-3V6M4 12v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6" fill="none" stroke="currentColor" strokeWidth="1.8" />
         </>
     ),
-    lastfm: <path d="M12 21s-8-4.5-8-11a5 5 0 0 1 8-4 5 5 0 0 1 8 4c0 6.5-8 11-8 11z" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />,
     wikipedia: (
         <>
             <path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v18H6.5a2.5 2.5 0 0 0 0 5H20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
