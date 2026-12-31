@@ -62,7 +62,7 @@ const dictionaries: Record<LangCode, Dict> = {
             privacy: 'Privacy Policy',
             feedback: 'Feedback',
             language: 'Language',
-            copyright: '© 2026 Blue Player. All rights reserved.',
+            copyright: '© 2027 Blue Player. All rights reserved.',
             theme: { system: 'System theme', light: 'Light theme', dark: 'Dark theme' },
             credits: {
                 bass: 'BASS Audio Library © Un4seen',
@@ -107,7 +107,7 @@ const dictionaries: Record<LangCode, Dict> = {
             feedback: 'Обратная связь',
             privacy: 'Политика конфиденциальности',
             language: 'Язык',
-            copyright: '© 2026 Blue Player. Все права защищены.',
+            copyright: '© 2027 Blue Player. Все права защищены.',
             theme: { system: 'Системная тема', light: 'Светлая тема', dark: 'Тёмная тема' },
             credits: {
                 bass: 'BASS Audio Library © Un4seen',
@@ -152,7 +152,7 @@ const dictionaries: Record<LangCode, Dict> = {
             privacy: 'Gizlilik Politikası',
             feedback: 'Geri bildirim',
             language: 'Dil',
-            copyright: '© 2026 Blue Player. Tüm hakları saklıdır.',
+            copyright: '© 2027 Blue Player. Tüm hakları saklıdır.',
             theme: { system: 'Sistem teması', light: 'Açık tema', dark: 'Koyu tema' },
             credits: {
                 bass: 'BASS Audio Library © Un4seen',
@@ -197,7 +197,7 @@ const dictionaries: Record<LangCode, Dict> = {
             privacy: 'Құпиялылық саясаты',
             feedback: 'Кері байланыс',
             language: 'Тіл',
-            copyright: '© 2026 Blue Player. Барлық құқықтар қорғалған.',
+            copyright: '© 2027 Blue Player. Барлық құқықтар қорғалған.',
             theme: { system: 'Жүйелік тема', light: 'Ашық тема', dark: 'Қараңғы тема' },
             credits: {
                 bass: 'BASS Audio Library © Un4seen',
@@ -242,7 +242,7 @@ const dictionaries: Record<LangCode, Dict> = {
             privacy: 'Maxfiylik siyosati',
             feedback: "Fikr-mulohaza",
             language: 'Til',
-            copyright: '© 2026 Blue Player. Barcha huquqlar himoyalangan.',
+            copyright: '© 2027 Blue Player. Barcha huquqlar himoyalangan.',
             theme: { system: 'Tizim mavzusi', light: "Yorug' mavzu", dark: 'Tungi mavzu' },
             credits: {
                 bass: 'BASS Audio Library © Un4seen',
@@ -287,7 +287,7 @@ const dictionaries: Record<LangCode, Dict> = {
             privacy: 'Купуялык саясаты',
             feedback: 'Кайтарым байланыш',
             language: 'Тил',
-            copyright: '© 2026 Blue Player. Бардык укуктар корголгон.',
+            copyright: '© 2027 Blue Player. Бардык укуктар корголгон.',
             theme: { system: 'Системалык тема', light: 'Ачык тема', dark: 'Караңгы тема' },
             credits: {
                 bass: 'BASS Audio Library © Un4seen',
@@ -332,7 +332,7 @@ const dictionaries: Record<LangCode, Dict> = {
             privacy: 'Сиёсати махфият',
             feedback: 'Фикру мулоҳиза',
             language: 'Забон',
-            copyright: '© 2026 Blue Player. Ҳамаи ҳуқуқ ҳифз шудааст.',
+            copyright: '© 2027 Blue Player. Ҳамаи ҳуқуқ ҳифз шудааст.',
             theme: { system: 'Мавзӯи системавӣ', light: 'Мавзӯи равшан', dark: 'Мавзӯи торик' },
             credits: {
                 bass: 'BASS Audio Library © Un4seen',
@@ -377,7 +377,7 @@ const dictionaries: Record<LangCode, Dict> = {
             privacy: 'Gizlinlik syýasaty',
             feedback: 'Pikir',
             language: 'Dil',
-            copyright: '© 2026 Blue Player. Ähli hukuklar goralýar.',
+            copyright: '© 2027 Blue Player. Ähli hukuklar goralýar.',
             theme: { system: 'Ulgam temasy', light: 'Açyk tema', dark: 'Garaňky tema' },
             credits: {
                 bass: 'BASS Audio Library © Un4seen',
